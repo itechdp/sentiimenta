@@ -174,7 +174,7 @@ export const CUSTOMERS = [
 
 // the page goes public (nav, footer, search engines) once one entry is not a sample
 export const CUSTOMERS_LIVE = CUSTOMERS.some(c => !c.sample)
-// a demo build (DEMO=1, set on the Render demo in render.yaml) links the page while it still holds samples; it
+// a demo build (DEMO=1 in the build environment) links the page while it still holds samples; it
 // stays out of search engines until CUSTOMERS_LIVE
 const DEMO = globalThis.process?.env?.DEMO === '1'
 export const CUSTOMERS_LINKED = CUSTOMERS_LIVE || DEMO
